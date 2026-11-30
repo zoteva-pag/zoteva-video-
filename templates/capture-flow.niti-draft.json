@@ -1,0 +1,20 @@
+{
+  "_about": "Records Niti AI drafting a फिरादपत्र from a plain description (the site's own sample case). Creates a draft in your account and uses credits. Adjust selectors if the app UI changes.",
+  "url": "https://app.hellowokil.com/",
+  "redact_text": ["Ayush"],
+  "pre_steps": [{"click": "text=नीति AI"}, {"wait": 3}],
+  "steps": [
+    {"wait": 1.0},
+    {"click": "text=फिराद लेख्नुहोस्"},
+    {"wait": 2.0},
+    {"type": {"selector": "textarea", "text": "छिमेकीले मेरो जग्गा मिचेर तारबार लगायो। फिरादपत्र चाहियो।", "cps": 14}},
+    {"mark": "asked"},
+    {"press": "Enter"},
+    {"wait_for": "text=नजिर", "timeout": 180, "mark": "working"},
+    {"wait_for": "text=फिरादपत्र", "timeout": 240},
+    {"wait": 8, "mark": "draft"},
+    {"scroll": 600, "duration": 3.0},
+    {"wait": 3},
+    {"mark": "end"}
+  ]
+}

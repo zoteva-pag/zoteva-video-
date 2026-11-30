@@ -1,0 +1,96 @@
+{
+  "video": "/home/claude/tests/t1/renders/t1_16x9_final.mp4",
+  "verdict": "PASS_WITH_WARNINGS",
+  "checks": [
+    {
+      "check": "video stream",
+      "status": "PASS",
+      "detail": "h264 High yuv420p",
+      "value": null
+    },
+    {
+      "check": "audio stream",
+      "status": "PASS",
+      "detail": "aac 48000 Hz 2ch",
+      "value": null
+    },
+    {
+      "check": "resolution",
+      "status": "PASS",
+      "detail": "1920x1080 (expected 1920x1080)",
+      "value": null
+    },
+    {
+      "check": "frame rate",
+      "status": "PASS",
+      "detail": "30.000 fps (expected 30)",
+      "value": null
+    },
+    {
+      "check": "duration",
+      "status": "PASS",
+      "detail": "36.667s (timeline 36.652s)",
+      "value": 36.666667
+    },
+    {
+      "check": "voice coverage",
+      "status": "PASS",
+      "detail": "video ends +2.61s after voice ends",
+      "value": null
+    },
+    {
+      "check": "black frames",
+      "status": "PASS",
+      "detail": "none >0.4s (0 short/edge)",
+      "value": null
+    },
+    {
+      "check": "frozen picture",
+      "status": "WARN",
+      "detail": "static >3s at [32.1]",
+      "value": null
+    },
+    {
+      "check": "silence",
+      "status": "PASS",
+      "detail": "no gap >2.5s",
+      "value": null
+    },
+    {
+      "check": "loudness",
+      "status": "PASS",
+      "detail": "-14.0 LUFS (target -14.0)",
+      "value": -14.0
+    },
+    {
+      "check": "true peak",
+      "status": "PASS",
+      "detail": "-1.0 dBTP (max -1.0)",
+      "value": -1.0
+    },
+    {
+      "check": "clipping",
+      "status": "PASS",
+      "detail": "0.000000% samples at full scale",
+      "value": null
+    },
+    {
+      "check": "voice sync",
+      "status": "PASS",
+      "detail": "voice found at 0.503s (expected 0.500s, Δ=+3 ms, corr=0.45)",
+      "value": 0.503
+    },
+    {
+      "check": "contact sheet",
+      "status": "PASS",
+      "detail": "/home/claude/tests/t1/renders/contact_16x9.jpg — needs visual review",
+      "value": null
+    },
+    {
+      "check": "visual judgement",
+      "status": "NOT_CHECKED",
+      "detail": "composition, typography, brand fidelity, motion quality: review contact sheet + preview frames",
+      "value": null
+    }
+  ]
+}

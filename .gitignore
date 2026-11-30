@@ -1,0 +1,10 @@
+remotion/node_modules/
+remotion/public/projects/
+remotion/public/products/
+**/__pycache__/
+**/.props_*.json
+.env
+
+node_modules/
+.env
+.DS_Store

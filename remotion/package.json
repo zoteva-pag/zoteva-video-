@@ -1,0 +1,25 @@
+{
+  "name": "zoteva-video-engine",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts"
+  },
+  "dependencies": {
+    "@fontsource/inter": "5.3.0",
+    "@fontsource/noto-sans-devanagari": "5.3.0",
+    "@fontsource/noto-serif-devanagari": "5.3.0",
+    "@fontsource/noto-serif": "5.3.0",
+    "@remotion/cli": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.0",
+    "typescript": "5.6.3"
+  }
+}

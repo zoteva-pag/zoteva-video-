@@ -1,0 +1,62 @@
+## A. Clean English read — pocketsphinx forced alignment
+method=asr(forced) coverage=0.817 sentences=10 duration=33.55s
+Guidance: Recording follows the script. Use script wording on screen; timing from audio.
+  Hours of precedent research.                 truth 0.49-2.21     aligned 0.47-2.23     Δ -17/+18 ms
+  Now, minutes.                                truth 2.89-3.74     aligned 2.88-3.75     Δ -3/+13 ms
+  Hello Wokil is a legal AI built for Nepal.   truth 4.53-7.67     aligned 4.54-7.67     Δ +9/+9 ms
+  Describe your case in your own words.        truth 8.29-10.40    aligned 8.29-10.40    Δ -6/+7 ms
+  In Nepali, English, or Romanized.            truth 11.13-13.41   aligned 11.12-13.43   Δ -7/+11 ms
+  Niti AI finds the facts, the matching Supr   truth 14.05-20.22   aligned 14.04-20.20   Δ -11/-11 ms
+  You review every source, approve the draft   truth 20.83-24.72   aligned 20.82-24.73   Δ -3/+9 ms
+  Hello Wokil gives you speed.                 truth 25.44-27.14   aligned 25.43-27.16   Δ -5/+20 ms
+  The decision stays yours.                    truth 27.74-29.20   aligned 27.73-29.21   Δ -3/+10 ms
+  Book your free demo at hellowokil dot com.   truth 29.91-32.63   aligned 29.89-32.70   Δ -12/+69 ms
+method=asr(forced) sentences=10 start MAE=8 ms (max 17) end MAE=18 ms (max 69)
+
+## B. Clean English read — energy alignment only (no ASR)
+method=energy coverage=None sentences=10 duration=33.55s
+  Hours of precedent research.                 truth 0.49-2.21     aligned 0.47-2.23     Δ -12/+18 ms
+  Now, minutes.                                truth 2.89-3.74     aligned 2.88-3.75     Δ -3/+13 ms
+  Hello Wokil is a legal AI built for Nepal.   truth 4.53-7.67     aligned 4.54-7.67     Δ +4/+9 ms
+  Describe your case in your own words.        truth 8.29-10.40    aligned 8.29-10.40    Δ -6/+7 ms
+  In Nepali, English, or Romanized.            truth 11.13-13.41   aligned 11.12-13.43   Δ -7/+11 ms
+  Niti AI finds the facts, the matching Supr   truth 14.05-20.22   aligned 14.04-20.20   Δ -11/-11 ms
+  You review every source, approve the draft   truth 20.83-24.72   aligned 20.82-24.73   Δ -3/+9 ms
+  Hello Wokil gives you speed.                 truth 25.44-27.14   aligned 25.43-27.16   Δ -5/+20 ms
+  The decision stays yours.                    truth 27.74-29.20   aligned 27.73-29.21   Δ -3/+10 ms
+  Book your free demo at hellowokil dot com.   truth 29.91-32.63   aligned 29.89-32.65   Δ -12/+14 ms
+method=energy sentences=10 start MAE=7 ms (max 12) end MAE=12 ms (max 20)
+
+## C. Mismatched recording (skipped sentence, ad-lib, substituted verb)
+pocketsphinx: free-decode/script agreement 76%, longest skipped run 4, longest ad-lib run 2
+pocketsphinx: recording diverges from the script -> keeping free-decode words (mismatch path)
+method=asr coverage=0.732 sentences=10 duration=31.67s
+Guidance: Partial match: the speaker skipped or changed some phrases. Captions must use what was SPOKEN; do not put skipped claims on screen as if narrated. Review mismatch list. Sentences [4] were NOT spoken: remove them from the scene plan or ask for a re-record.
+  skipped_script_phrases: 1 -> ['In Nepali, English, or']
+  ad_libs_not_in_script: 6 -> ['walk', 'guy good', 'honestly just', 'war', 'walk', 'hello']
+  substitutions: 15 -> ['Now,', 'Wokil', 'a', 'AI', 'built', 'Romanized.']
+  Hours of precedent research.                 truth 0.49-2.21     aligned 0.47-2.23     Δ -17/+18 ms
+  Now, minutes.                                truth 2.89-3.74     aligned 2.88-3.75     Δ -3/+13 ms
+  Hello Wokil is a legal AI built for Nepal.   truth 4.53-7.67     aligned 4.54-7.67     Δ +4/+9 ms
+  Honestly, just describe your case in your    truth 8.34-11.44    aligned 8.31-11.46    Δ -26/+14 ms
+  Niti AI locates the facts, the matching Su   truth 12.02-18.32   aligned 12.02-18.34   Δ -3/+16 ms
+  You review every source, approve the draft   truth 18.95-22.84   aligned 18.95-22.84   Δ -3/+8 ms
+  Hello Wokil gives you speed.                 truth 23.56-25.27   aligned 23.55-25.29   Δ -5/+19 ms
+  The decision stays yours.                    truth 25.86-27.33   aligned 25.86-27.34   Δ -4/+9 ms
+  Book your free demo at hellowokil dot com.   truth 28.03-30.75   aligned 28.02-30.82   Δ -13/+68 ms
+method=asr sentences=9 start MAE=9 ms (max 26) end MAE=19 ms (max 68)
+
+## D. Nepali (Devanagari) — energy alignment, no ASR
+method=energy coverage=None sentences=8 duration=25.65s
+  घण्टौँको नजिर खोज, अब मिनेटमै।               truth 0.39-2.88     aligned 0.38-2.87     Δ -11/-14 ms
+  मुद्दाको कुरा आफ्नै शब्दमा लेख्नुहोस्।       truth 3.45-6.39     aligned 3.44-6.38     Δ -8/-11 ms
+  Niti AI ले नजिर र कानून आफैँ खोज्छ।          truth 6.96-10.62    aligned 6.96-10.62    Δ -9/-1 ms
+  तपाईं जाँचेर Word मा निकाल्नुहोस्।           truth 11.19-14.31   aligned 11.18-14.29   Δ -12/-15 ms
+  AI ले गल्ती गर्न सक्छ।                       truth 14.88-17.38   aligned 14.88-17.39   Δ -6/+3 ms
+  त्यसैले हरेक स्रोत देखाइन्छ।                 truth 17.94-20.03   aligned 17.93-20.05   Δ -11/+12 ms
+  Hello Wokil ले गति दिन्छ।                    truth 20.62-22.88   aligned 20.61-22.86   Δ -7/-10 ms
+  निर्णय तपाईंको।                              truth 23.45-24.75   aligned 23.45-24.75   Δ -4/+10 ms
+method=energy sentences=8 start MAE=9 ms (max 12) end MAE=10 ms (max 15)
+
+## E. Timeline guard on unspoken sentence
+ERROR: scene 'skipped' covers only sentence(s) [4] that were not spoken in the recording. Drop the scene (fold its visual into a neighbour) or get a re-record.

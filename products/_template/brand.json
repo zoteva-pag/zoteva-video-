@@ -1,0 +1,21 @@
+{
+  "name": "Product Name",
+  "url": "example.com",
+  "logo": "logo.png",
+  "logoNeedsLightBg": true,
+  "numerals": "latin",
+  "colors": {
+    "navy": "#0E1A33", "navy2": "#13234A", "navyGlow": "#203566", "ink": "#121A2E",
+    "cream": "#F7F4ED", "paper": "#FFFFFF", "sand": "#EFEADF",
+    "gold": "#D9B779", "goldDeep": "#8A6A2C",
+    "crimson": "#B3263E", "crimsonTint": "#FDECEF",
+    "green": "#0F6E5A", "greenTint": "#E8F5F0",
+    "slate": "#4A5168", "muted": "#5F667B", "line": "#E4DFD3", "mist": "#C8D0E4", "steel": "#9AA6C4"
+  },
+  "fonts": {
+    "display": "'Noto Serif', Georgia, serif",
+    "body": "'Inter', system-ui, sans-serif",
+    "ui": "'Inter', system-ui, sans-serif"
+  },
+  "_notes": "Keys map to roles: navy*=dark stage, cream/paper=light stage, gold=accent/hairlines, crimson=primary CTA only, green=success. Measure from the product's computed CSS; never eyeball."
+}

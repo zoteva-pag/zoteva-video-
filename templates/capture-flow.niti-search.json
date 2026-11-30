@@ -1,0 +1,17 @@
+{
+  "_about": "Records Niti AI answering a precedent question on app.hellowokil.com. Selectors were taken from the app UI on 2026-11-29; if the app changes, edit the 'click'/'selector' values. Uses your credits once.",
+  "url": "https://app.hellowokil.com/",
+  "redact_text": ["Ayush"],
+  "pre_steps": [{"click": "text=नीति AI"}, {"wait": 3}],
+  "steps": [
+    {"wait": 1.2},
+    {"type": {"selector": "[placeholder*='प्रश्न सोध्नुहोस्']", "text": "छिमेकीले जग्गा मिचेर तारबार लगायो। जग्गा खिचोला मुद्दामा सर्वोच्च अदालतका मुख्य नजिर के छन्?", "cps": 16}},
+    {"mark": "asked"},
+    {"press": "Enter"},
+    {"wait_for": "text=ने.का.प.", "timeout": 150, "mark": "answer"},
+    {"wait": 6},
+    {"scroll": 700, "duration": 3.0},
+    {"wait": 3},
+    {"mark": "end"}
+  ]
+}

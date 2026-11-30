@@ -1,0 +1,1717 @@
+{
+  "version": 1,
+  "project": "t1",
+  "product": "hello-wokil",
+  "fps": 30,
+  "durationInFrames": 1100,
+  "duration": 36.652,
+  "language": "en",
+  "voice": {
+    "src": "voice.wav",
+    "delay": 0.5,
+    "duration": 33.552
+  },
+  "music": null,
+  "sfx": [
+    {
+      "name": "swell",
+      "time": 2.0,
+      "gain_db": -16.0,
+      "scene": "hook"
+    },
+    {
+      "name": "impact",
+      "time": 3.4,
+      "gain_db": -22.0,
+      "scene": "hook"
+    },
+    {
+      "name": "whoosh_soft",
+      "time": 4.533,
+      "gain_db": -20.0,
+      "scene": "intro"
+    },
+    {
+      "name": "whoosh",
+      "time": 8.333,
+      "gain_db": -20.0,
+      "scene": "describe"
+    },
+    {
+      "name": "typing",
+      "time": 9.1,
+      "gain_db": -22.0,
+      "scene": "describe"
+    },
+    {
+      "name": "pop",
+      "time": 15.933,
+      "gain_db": -20.0,
+      "scene": "niti"
+    },
+    {
+      "name": "pop",
+      "time": 18.3,
+      "gain_db": -20.0,
+      "scene": "niti"
+    },
+    {
+      "name": "pop",
+      "time": 19.5,
+      "gain_db": -20.0,
+      "scene": "niti"
+    },
+    {
+      "name": "paper",
+      "time": 20.833,
+      "gain_db": -18.0,
+      "scene": "review"
+    },
+    {
+      "name": "click",
+      "time": 22.867,
+      "gain_db": -16.0,
+      "scene": "review"
+    },
+    {
+      "name": "chime",
+      "time": 22.947,
+      "gain_db": -22.0,
+      "scene": "review"
+    },
+    {
+      "name": "pop",
+      "time": 24.767,
+      "gain_db": -20.0,
+      "scene": "review"
+    },
+    {
+      "name": "whoosh_soft",
+      "time": 25.5,
+      "gain_db": -22.0,
+      "scene": "values"
+    },
+    {
+      "name": "whoosh",
+      "time": 29.933,
+      "gain_db": -20.0,
+      "scene": "cta"
+    },
+    {
+      "name": "confirm",
+      "time": 30.767,
+      "gain_db": -20.0,
+      "scene": "cta"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "ArchiveShelf",
+      "from": 0,
+      "durationInFrames": 145,
+      "transition": "cut",
+      "transitionFrames": 0,
+      "camera": "drift-left",
+      "theme": "dark",
+      "props": {
+        "lines": [
+          {
+            "text": "घण्टौँको नजिर खोज,",
+            "size": 124
+          },
+          {
+            "text": "अब मिनेटमै।",
+            "size": 124,
+            "emphasis": [
+              "मिनेटमै।"
+            ],
+            "at": "now"
+          }
+        ],
+        "sync": "stagger"
+      },
+      "anchors": {
+        "now": 102
+      },
+      "words": [
+        {
+          "text": "Hours",
+          "from": 29,
+          "to": 42
+        },
+        {
+          "text": "of",
+          "from": 42,
+          "to": 45
+        },
+        {
+          "text": "precedent",
+          "from": 45,
+          "to": 61
+        },
+        {
+          "text": "research.",
+          "from": 61,
+          "to": 82
+        },
+        {
+          "text": "Now,",
+          "from": 102,
+          "to": 111
+        },
+        {
+          "text": "minutes.",
+          "from": 111,
+          "to": 128
+        }
+      ],
+      "voiceover": "Hours of precedent research. Now, minutes.",
+      "start": 0.0,
+      "end": 4.833
+    },
+    {
+      "id": "intro",
+      "type": "KineticHeadline",
+      "from": 145,
+      "durationInFrames": 113,
+      "transition": "wipe",
+      "transitionFrames": 18,
+      "camera": "push-in",
+      "theme": "dark",
+      "props": {
+        "kicker": "Hello Wokil",
+        "align": "center",
+        "lines": [
+          {
+            "text": "नेपालको Legal AI",
+            "size": 124,
+            "emphasis": [
+              "Legal",
+              "AI"
+            ]
+          }
+        ],
+        "sub": "नजिर खोज · कानुनी मस्यौदा · मुद्दा व्यवस्थापन",
+        "subAt": "nepal"
+      },
+      "anchors": {
+        "nepal": 83
+      },
+      "words": [
+        {
+          "text": "Hello",
+          "from": 6,
+          "to": 14
+        },
+        {
+          "text": "Wokil",
+          "from": 14,
+          "to": 31
+        },
+        {
+          "text": "is",
+          "from": 37,
+          "to": 40
+        },
+        {
+          "text": "a",
+          "from": 40,
+          "to": 42
+        },
+        {
+          "text": "legal",
+          "from": 42,
+          "to": 56
+        },
+        {
+          "text": "AI",
+          "from": 56,
+          "to": 70
+        },
+        {
+          "text": "built",
+          "from": 70,
+          "to": 78
+        },
+        {
+          "text": "for",
+          "from": 78,
+          "to": 83
+        },
+        {
+          "text": "Nepal.",
+          "from": 83,
+          "to": 100
+        }
+      ],
+      "voiceover": "Hello Wokil is a legal AI built for Nepal.",
+      "start": 4.833,
+      "end": 8.6
+    },
+    {
+      "id": "describe",
+      "type": "CaseInput",
+      "from": 258,
+      "durationInFrames": 172,
+      "transition": "slide-up",
+      "transitionFrames": 16,
+      "camera": [
+        {
+          "at": 0,
+          "scale": 1
+        },
+        {
+          "at": "anchor:langs",
+          "scale": 1.05,
+          "x": 0.04,
+          "y": 0.02
+        }
+      ],
+      "theme": "dark",
+      "props": {
+        "lines": [
+          {
+            "text": "Describe your case",
+            "size": 60
+          },
+          {
+            "text": "in your own words.",
+            "size": 60,
+            "emphasis": [
+              "own",
+              "words."
+            ]
+          }
+        ],
+        "typeAt": 14,
+        "sendAt": "100%",
+        "chips": [
+          {
+            "icon": "doc",
+            "text": "नेपाली, English वा Romanized मा",
+            "at": "langs"
+          },
+          {
+            "icon": "mic",
+            "text": "लेख्न मन नभए बोलेर भन्नुहोस्",
+            "at": "roman"
+          },
+          {
+            "icon": "clip",
+            "text": "वा कागजको PDF, Word वा फोटो राख्नुहोस्",
+            "at": "roman"
+          }
+        ]
+      },
+      "anchors": {
+        "langs": 91,
+        "english": 116,
+        "roman": 134
+      },
+      "words": [
+        {
+          "text": "Describe",
+          "from": 6,
+          "to": 21
+        },
+        {
+          "text": "your",
+          "from": 21,
+          "to": 25
+        },
+        {
+          "text": "case",
+          "from": 25,
+          "to": 38
+        },
+        {
+          "text": "in",
+          "from": 38,
+          "to": 41
+        },
+        {
+          "text": "your",
+          "from": 41,
+          "to": 46
+        },
+        {
+          "text": "own",
+          "from": 46,
+          "to": 53
+        },
+        {
+          "text": "words.",
+          "from": 53,
+          "to": 69
+        },
+        {
+          "text": "In",
+          "from": 91,
+          "to": 94
+        },
+        {
+          "text": "Nepali,",
+          "from": 94,
+          "to": 112
+        },
+        {
+          "text": "English,",
+          "from": 116,
+          "to": 130
+        },
+        {
+          "text": "or",
+          "from": 130,
+          "to": 134
+        },
+        {
+          "text": "Romanized.",
+          "from": 134,
+          "to": 160
+        }
+      ],
+      "voiceover": "Describe your case in your own words. In Nepali, English, or Romanized.",
+      "start": 8.6,
+      "end": 14.333
+    },
+    {
+      "id": "niti",
+      "type": "NitiProgress",
+      "from": 430,
+      "durationInFrames": 204,
+      "transition": "blur",
+      "transitionFrames": 14,
+      "camera": "static",
+      "theme": "dark",
+      "props": {
+        "lines": [
+          {
+            "text": "Niti AI finds",
+            "size": 60
+          },
+          {
+            "text": "the facts, the precedents,",
+            "size": 60
+          },
+          {
+            "text": "and the laws that apply.",
+            "size": 60,
+            "emphasis": [
+              "laws"
+            ]
+          }
+        ],
+        "items": [
+          {
+            "text": "तथ्य निकालियो",
+            "at": "facts"
+          },
+          {
+            "text": "मिल्दो नजिर खोजियो",
+            "at": "precedents"
+          },
+          {
+            "text": "लागू हुने कानून खोजियो",
+            "at": "laws"
+          }
+        ]
+      },
+      "anchors": {
+        "facts": 48,
+        "precedents": 119,
+        "laws": 155
+      },
+      "words": [
+        {
+          "text": "Niti",
+          "from": 6,
+          "to": 20
+        },
+        {
+          "text": "AI",
+          "from": 20,
+          "to": 35
+        },
+        {
+          "text": "finds",
+          "from": 35,
+          "to": 48
+        },
+        {
+          "text": "the",
+          "from": 48,
+          "to": 50
+        },
+        {
+          "text": "facts,",
+          "from": 50,
+          "to": 66
+        },
+        {
+          "text": "the",
+          "from": 78,
+          "to": 80
+        },
+        {
+          "text": "matching",
+          "from": 80,
+          "to": 94
+        },
+        {
+          "text": "Supreme",
+          "from": 94,
+          "to": 110
+        },
+        {
+          "text": "Court",
+          "from": 110,
+          "to": 119
+        },
+        {
+          "text": "precedents,",
+          "from": 119,
+          "to": 140
+        },
+        {
+          "text": "and",
+          "from": 150,
+          "to": 153
+        },
+        {
+          "text": "the",
+          "from": 153,
+          "to": 155
+        },
+        {
+          "text": "laws",
+          "from": 155,
+          "to": 171
+        },
+        {
+          "text": "that",
+          "from": 171,
+          "to": 175
+        },
+        {
+          "text": "apply.",
+          "from": 175,
+          "to": 191
+        }
+      ],
+      "voiceover": "Niti AI finds the facts, the matching Supreme Court precedents, and the laws that apply.",
+      "start": 14.333,
+      "end": 21.133
+    },
+    {
+      "id": "review",
+      "type": "DraftReview",
+      "from": 634,
+      "durationInFrames": 138,
+      "transition": "paper",
+      "transitionFrames": 18,
+      "camera": [
+        {
+          "at": 0,
+          "scale": 1.0
+        },
+        {
+          "at": "anchor:approve",
+          "scale": 1.06,
+          "x": 0.05,
+          "y": 0.06
+        },
+        {
+          "at": "100%",
+          "scale": 1.02,
+          "x": 0.02,
+          "y": 0.02
+        }
+      ],
+      "theme": "dark",
+      "props": {
+        "lines": [
+          {
+            "text": "You review",
+            "size": 70
+          },
+          {
+            "text": "every source.",
+            "size": 70,
+            "emphasis": [
+              "source."
+            ]
+          }
+        ],
+        "emptyAt": "source",
+        "approveAt": "approve",
+        "exportAt": "word"
+      },
+      "anchors": {
+        "source": 19,
+        "approve": 52,
+        "word": 109
+      },
+      "words": [
+        {
+          "text": "You",
+          "from": 6,
+          "to": 9
+        },
+        {
+          "text": "review",
+          "from": 9,
+          "to": 19
+        },
+        {
+          "text": "every",
+          "from": 19,
+          "to": 27
+        },
+        {
+          "text": "source,",
+          "from": 27,
+          "to": 45
+        },
+        {
+          "text": "approve",
+          "from": 52,
+          "to": 64
+        },
+        {
+          "text": "the",
+          "from": 64,
+          "to": 67
+        },
+        {
+          "text": "draft,",
+          "from": 67,
+          "to": 84
+        },
+        {
+          "text": "and",
+          "from": 84,
+          "to": 88
+        },
+        {
+          "text": "export",
+          "from": 88,
+          "to": 103
+        },
+        {
+          "text": "it",
+          "from": 103,
+          "to": 105
+        },
+        {
+          "text": "to",
+          "from": 105,
+          "to": 109
+        },
+        {
+          "text": "Word.",
+          "from": 109,
+          "to": 123
+        }
+      ],
+      "voiceover": "You review every source, approve the draft, and export it to Word.",
+      "start": 21.133,
+      "end": 25.733
+    },
+    {
+      "id": "values",
+      "type": "Statement",
+      "from": 772,
+      "durationInFrames": 134,
+      "transition": "fade",
+      "transitionFrames": 14,
+      "camera": "push-in-strong",
+      "theme": "dark",
+      "props": {
+        "lines": [
+          {
+            "text": "Hello Wokil ले गति दिन्छ।",
+            "size": 100
+          },
+          {
+            "text": "निर्णय तपाईंको।",
+            "size": 100,
+            "emphasis": [
+              "तपाईंको।"
+            ],
+            "at": "decision"
+          }
+        ],
+        "sync": "stagger"
+      },
+      "anchors": {
+        "decision": 75
+      },
+      "words": [
+        {
+          "text": "Hello",
+          "from": 6,
+          "to": 15
+        },
+        {
+          "text": "Wokil",
+          "from": 15,
+          "to": 31
+        },
+        {
+          "text": "gives",
+          "from": 31,
+          "to": 38
+        },
+        {
+          "text": "you",
+          "from": 38,
+          "to": 41
+        },
+        {
+          "text": "speed.",
+          "from": 41,
+          "to": 58
+        },
+        {
+          "text": "The",
+          "from": 75,
+          "to": 77
+        },
+        {
+          "text": "decision",
+          "from": 77,
+          "to": 91
+        },
+        {
+          "text": "stays",
+          "from": 91,
+          "to": 102
+        },
+        {
+          "text": "yours.",
+          "from": 102,
+          "to": 119
+        }
+      ],
+      "voiceover": "Hello Wokil gives you speed. The decision stays yours.",
+      "start": 25.733,
+      "end": 30.2
+    },
+    {
+      "id": "cta",
+      "type": "EndCard",
+      "from": 906,
+      "durationInFrames": 194,
+      "transition": "slide-left",
+      "transitionFrames": 16,
+      "camera": "static",
+      "theme": "dark",
+      "props": {
+        "tagline": "नेपालको Legal AI",
+        "cta": "Free Demo बुक गर्नुहोस्",
+        "url": "hellowokil.com",
+        "ctaAt": "demo"
+      },
+      "anchors": {
+        "demo": 17
+      },
+      "words": [
+        {
+          "text": "Book",
+          "from": 6,
+          "to": 13
+        },
+        {
+          "text": "your",
+          "from": 13,
+          "to": 17
+        },
+        {
+          "text": "free",
+          "from": 17,
+          "to": 26
+        },
+        {
+          "text": "demo",
+          "from": 26,
+          "to": 38
+        },
+        {
+          "text": "at",
+          "from": 38,
+          "to": 46
+        },
+        {
+          "text": "hellowokil",
+          "from": 46,
+          "to": 66
+        },
+        {
+          "text": "dot",
+          "from": 66,
+          "to": 74
+        },
+        {
+          "text": "com.",
+          "from": 74,
+          "to": 90
+        }
+      ],
+      "voiceover": "Book your free demo at hellowokil dot com.",
+      "start": 30.2,
+      "end": 36.667
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "style": "clean",
+    "landscape": [
+      {
+        "text": "Hours of precedent research.",
+        "start": 0.97,
+        "end": 2.725,
+        "words": [
+          {
+            "w": "Hours",
+            "start": 0.97,
+            "end": 1.39
+          },
+          {
+            "w": "of",
+            "start": 1.39,
+            "end": 1.49
+          },
+          {
+            "w": "precedent",
+            "start": 1.49,
+            "end": 2.03
+          },
+          {
+            "w": "research.",
+            "start": 2.03,
+            "end": 2.725
+          }
+        ]
+      },
+      {
+        "text": "Now, minutes. Hello Wokil is a legal AI",
+        "start": 3.385,
+        "end": 7.17,
+        "words": [
+          {
+            "w": "Now,",
+            "start": 3.385,
+            "end": 3.69
+          },
+          {
+            "w": "minutes.",
+            "start": 3.69,
+            "end": 4.255
+          },
+          {
+            "w": "Hello",
+            "start": 5.04,
+            "end": 5.29
+          },
+          {
+            "w": "Wokil",
+            "start": 5.29,
+            "end": 5.865
+          },
+          {
+            "w": "is",
+            "start": 6.055,
+            "end": 6.16
+          },
+          {
+            "w": "a",
+            "start": 6.16,
+            "end": 6.22
+          },
+          {
+            "w": "legal",
+            "start": 6.22,
+            "end": 6.71
+          },
+          {
+            "w": "AI",
+            "start": 6.71,
+            "end": 7.17
+          }
+        ]
+      },
+      {
+        "text": "built for Nepal. Describe your case in",
+        "start": 7.17,
+        "end": 9.97,
+        "words": [
+          {
+            "w": "built",
+            "start": 7.17,
+            "end": 7.44
+          },
+          {
+            "w": "for",
+            "start": 7.44,
+            "end": 7.6
+          },
+          {
+            "w": "Nepal.",
+            "start": 7.6,
+            "end": 8.175
+          },
+          {
+            "w": "Describe",
+            "start": 8.785,
+            "end": 9.31
+          },
+          {
+            "w": "your",
+            "start": 9.31,
+            "end": 9.44
+          },
+          {
+            "w": "case",
+            "start": 9.44,
+            "end": 9.87
+          },
+          {
+            "w": "in",
+            "start": 9.87,
+            "end": 9.97
+          }
+        ]
+      },
+      {
+        "text": "your own words. In Nepali,",
+        "start": 9.97,
+        "end": 12.475,
+        "words": [
+          {
+            "w": "your",
+            "start": 9.97,
+            "end": 10.12
+          },
+          {
+            "w": "own",
+            "start": 10.12,
+            "end": 10.38
+          },
+          {
+            "w": "words.",
+            "start": 10.38,
+            "end": 10.905
+          },
+          {
+            "w": "In",
+            "start": 11.625,
+            "end": 11.72
+          },
+          {
+            "w": "Nepali,",
+            "start": 11.72,
+            "end": 12.345
+          }
+        ]
+      },
+      {
+        "text": "English, or Romanized.",
+        "start": 12.475,
+        "end": 13.925,
+        "words": [
+          {
+            "w": "English,",
+            "start": 12.475,
+            "end": 12.92
+          },
+          {
+            "w": "or",
+            "start": 12.92,
+            "end": 13.05
+          },
+          {
+            "w": "Romanized.",
+            "start": 13.05,
+            "end": 13.925
+          }
+        ]
+      },
+      {
+        "text": "Niti AI finds the facts,",
+        "start": 14.535,
+        "end": 16.935,
+        "words": [
+          {
+            "w": "Niti",
+            "start": 14.535,
+            "end": 15.0
+          },
+          {
+            "w": "AI",
+            "start": 15.0,
+            "end": 15.49
+          },
+          {
+            "w": "finds",
+            "start": 15.49,
+            "end": 15.92
+          },
+          {
+            "w": "the",
+            "start": 15.92,
+            "end": 15.99
+          },
+          {
+            "w": "facts,",
+            "start": 15.99,
+            "end": 16.545
+          }
+        ]
+      },
+      {
+        "text": "the matching Supreme Court precedents,",
+        "start": 16.935,
+        "end": 19.335,
+        "words": [
+          {
+            "w": "the",
+            "start": 16.935,
+            "end": 16.99
+          },
+          {
+            "w": "matching",
+            "start": 16.99,
+            "end": 17.48
+          },
+          {
+            "w": "Supreme",
+            "start": 17.48,
+            "end": 18.0
+          },
+          {
+            "w": "Court",
+            "start": 18.0,
+            "end": 18.29
+          },
+          {
+            "w": "precedents,",
+            "start": 18.29,
+            "end": 19.005
+          }
+        ]
+      },
+      {
+        "text": "and the laws that apply.",
+        "start": 19.335,
+        "end": 20.705,
+        "words": [
+          {
+            "w": "and",
+            "start": 19.335,
+            "end": 19.44
+          },
+          {
+            "w": "the",
+            "start": 19.44,
+            "end": 19.5
+          },
+          {
+            "w": "laws",
+            "start": 19.5,
+            "end": 20.03
+          },
+          {
+            "w": "that",
+            "start": 20.03,
+            "end": 20.16
+          },
+          {
+            "w": "apply.",
+            "start": 20.16,
+            "end": 20.705
+          }
+        ]
+      },
+      {
+        "text": "You review every source,",
+        "start": 21.325,
+        "end": 22.875,
+        "words": [
+          {
+            "w": "You",
+            "start": 21.325,
+            "end": 21.43
+          },
+          {
+            "w": "review",
+            "start": 21.43,
+            "end": 21.75
+          },
+          {
+            "w": "every",
+            "start": 21.75,
+            "end": 22.04
+          },
+          {
+            "w": "source,",
+            "start": 22.04,
+            "end": 22.625
+          }
+        ]
+      },
+      {
+        "text": "approve the draft, and export it to Word.",
+        "start": 22.875,
+        "end": 25.225,
+        "words": [
+          {
+            "w": "approve",
+            "start": 22.875,
+            "end": 23.26
+          },
+          {
+            "w": "the",
+            "start": 23.26,
+            "end": 23.35
+          },
+          {
+            "w": "draft,",
+            "start": 23.35,
+            "end": 23.94
+          },
+          {
+            "w": "and",
+            "start": 23.94,
+            "end": 24.07
+          },
+          {
+            "w": "export",
+            "start": 24.07,
+            "end": 24.58
+          },
+          {
+            "w": "it",
+            "start": 24.58,
+            "end": 24.65
+          },
+          {
+            "w": "to",
+            "start": 24.65,
+            "end": 24.75
+          },
+          {
+            "w": "Word.",
+            "start": 24.75,
+            "end": 25.225
+          }
+        ]
+      },
+      {
+        "text": "Hello Wokil gives you speed.",
+        "start": 25.935,
+        "end": 28.235,
+        "words": [
+          {
+            "w": "Hello",
+            "start": 25.935,
+            "end": 26.25
+          },
+          {
+            "w": "Wokil",
+            "start": 26.25,
+            "end": 26.77
+          },
+          {
+            "w": "gives",
+            "start": 26.77,
+            "end": 27.01
+          },
+          {
+            "w": "you",
+            "start": 27.01,
+            "end": 27.11
+          },
+          {
+            "w": "speed.",
+            "start": 27.11,
+            "end": 27.665
+          }
+        ]
+      },
+      {
+        "text": "The decision stays yours.",
+        "start": 28.235,
+        "end": 29.715,
+        "words": [
+          {
+            "w": "The",
+            "start": 28.235,
+            "end": 28.29
+          },
+          {
+            "w": "decision",
+            "start": 28.29,
+            "end": 28.78
+          },
+          {
+            "w": "stays",
+            "start": 28.78,
+            "end": 29.15
+          },
+          {
+            "w": "yours.",
+            "start": 29.15,
+            "end": 29.715
+          }
+        ]
+      },
+      {
+        "text": "Book your free demo at hellowokil dot com.",
+        "start": 30.395,
+        "end": 33.2,
+        "words": [
+          {
+            "w": "Book",
+            "start": 30.395,
+            "end": 30.64
+          },
+          {
+            "w": "your",
+            "start": 30.64,
+            "end": 30.76
+          },
+          {
+            "w": "free",
+            "start": 30.76,
+            "end": 31.05
+          },
+          {
+            "w": "demo",
+            "start": 31.05,
+            "end": 31.47
+          },
+          {
+            "w": "at",
+            "start": 31.47,
+            "end": 31.74
+          },
+          {
+            "w": "hellowokil",
+            "start": 31.74,
+            "end": 32.39
+          },
+          {
+            "w": "dot",
+            "start": 32.39,
+            "end": 32.68
+          },
+          {
+            "w": "com.",
+            "start": 32.68,
+            "end": 33.2
+          }
+        ]
+      }
+    ],
+    "portrait": [
+      {
+        "text": "Hours of precedent",
+        "start": 0.97,
+        "end": 2.03,
+        "words": [
+          {
+            "w": "Hours",
+            "start": 0.97,
+            "end": 1.39
+          },
+          {
+            "w": "of",
+            "start": 1.39,
+            "end": 1.49
+          },
+          {
+            "w": "precedent",
+            "start": 1.49,
+            "end": 2.03
+          }
+        ]
+      },
+      {
+        "text": "research. Now,",
+        "start": 2.03,
+        "end": 3.69,
+        "words": [
+          {
+            "w": "research.",
+            "start": 2.03,
+            "end": 2.725
+          },
+          {
+            "w": "Now,",
+            "start": 3.385,
+            "end": 3.69
+          }
+        ]
+      },
+      {
+        "text": "minutes. Hello Wokil is",
+        "start": 3.69,
+        "end": 6.16,
+        "words": [
+          {
+            "w": "minutes.",
+            "start": 3.69,
+            "end": 4.255
+          },
+          {
+            "w": "Hello",
+            "start": 5.04,
+            "end": 5.29
+          },
+          {
+            "w": "Wokil",
+            "start": 5.29,
+            "end": 5.865
+          },
+          {
+            "w": "is",
+            "start": 6.055,
+            "end": 6.16
+          }
+        ]
+      },
+      {
+        "text": "a legal AI built for",
+        "start": 6.16,
+        "end": 7.6,
+        "words": [
+          {
+            "w": "a",
+            "start": 6.16,
+            "end": 6.22
+          },
+          {
+            "w": "legal",
+            "start": 6.22,
+            "end": 6.71
+          },
+          {
+            "w": "AI",
+            "start": 6.71,
+            "end": 7.17
+          },
+          {
+            "w": "built",
+            "start": 7.17,
+            "end": 7.44
+          },
+          {
+            "w": "for",
+            "start": 7.44,
+            "end": 7.6
+          }
+        ]
+      },
+      {
+        "text": "Nepal. Describe your",
+        "start": 7.6,
+        "end": 9.44,
+        "words": [
+          {
+            "w": "Nepal.",
+            "start": 7.6,
+            "end": 8.175
+          },
+          {
+            "w": "Describe",
+            "start": 8.785,
+            "end": 9.31
+          },
+          {
+            "w": "your",
+            "start": 9.31,
+            "end": 9.44
+          }
+        ]
+      },
+      {
+        "text": "case in your own words.",
+        "start": 9.44,
+        "end": 10.905,
+        "words": [
+          {
+            "w": "case",
+            "start": 9.44,
+            "end": 9.87
+          },
+          {
+            "w": "in",
+            "start": 9.87,
+            "end": 9.97
+          },
+          {
+            "w": "your",
+            "start": 9.97,
+            "end": 10.12
+          },
+          {
+            "w": "own",
+            "start": 10.12,
+            "end": 10.38
+          },
+          {
+            "w": "words.",
+            "start": 10.38,
+            "end": 10.905
+          }
+        ]
+      },
+      {
+        "text": "In Nepali, English,",
+        "start": 11.625,
+        "end": 12.92,
+        "words": [
+          {
+            "w": "In",
+            "start": 11.625,
+            "end": 11.72
+          },
+          {
+            "w": "Nepali,",
+            "start": 11.72,
+            "end": 12.345
+          },
+          {
+            "w": "English,",
+            "start": 12.475,
+            "end": 12.92
+          }
+        ]
+      },
+      {
+        "text": "or Romanized.",
+        "start": 12.92,
+        "end": 13.925,
+        "words": [
+          {
+            "w": "or",
+            "start": 12.92,
+            "end": 13.05
+          },
+          {
+            "w": "Romanized.",
+            "start": 13.05,
+            "end": 13.925
+          }
+        ]
+      },
+      {
+        "text": "Niti AI finds the facts,",
+        "start": 14.535,
+        "end": 16.935,
+        "words": [
+          {
+            "w": "Niti",
+            "start": 14.535,
+            "end": 15.0
+          },
+          {
+            "w": "AI",
+            "start": 15.0,
+            "end": 15.49
+          },
+          {
+            "w": "finds",
+            "start": 15.49,
+            "end": 15.92
+          },
+          {
+            "w": "the",
+            "start": 15.92,
+            "end": 15.99
+          },
+          {
+            "w": "facts,",
+            "start": 15.99,
+            "end": 16.545
+          }
+        ]
+      },
+      {
+        "text": "the matching Supreme",
+        "start": 16.935,
+        "end": 18.0,
+        "words": [
+          {
+            "w": "the",
+            "start": 16.935,
+            "end": 16.99
+          },
+          {
+            "w": "matching",
+            "start": 16.99,
+            "end": 17.48
+          },
+          {
+            "w": "Supreme",
+            "start": 17.48,
+            "end": 18.0
+          }
+        ]
+      },
+      {
+        "text": "Court precedents,",
+        "start": 18.0,
+        "end": 19.335,
+        "words": [
+          {
+            "w": "Court",
+            "start": 18.0,
+            "end": 18.29
+          },
+          {
+            "w": "precedents,",
+            "start": 18.29,
+            "end": 19.005
+          }
+        ]
+      },
+      {
+        "text": "and the laws that apply.",
+        "start": 19.335,
+        "end": 20.705,
+        "words": [
+          {
+            "w": "and",
+            "start": 19.335,
+            "end": 19.44
+          },
+          {
+            "w": "the",
+            "start": 19.44,
+            "end": 19.5
+          },
+          {
+            "w": "laws",
+            "start": 19.5,
+            "end": 20.03
+          },
+          {
+            "w": "that",
+            "start": 20.03,
+            "end": 20.16
+          },
+          {
+            "w": "apply.",
+            "start": 20.16,
+            "end": 20.705
+          }
+        ]
+      },
+      {
+        "text": "You review every source,",
+        "start": 21.325,
+        "end": 22.875,
+        "words": [
+          {
+            "w": "You",
+            "start": 21.325,
+            "end": 21.43
+          },
+          {
+            "w": "review",
+            "start": 21.43,
+            "end": 21.75
+          },
+          {
+            "w": "every",
+            "start": 21.75,
+            "end": 22.04
+          },
+          {
+            "w": "source,",
+            "start": 22.04,
+            "end": 22.625
+          }
+        ]
+      },
+      {
+        "text": "approve the draft,",
+        "start": 22.875,
+        "end": 23.94,
+        "words": [
+          {
+            "w": "approve",
+            "start": 22.875,
+            "end": 23.26
+          },
+          {
+            "w": "the",
+            "start": 23.26,
+            "end": 23.35
+          },
+          {
+            "w": "draft,",
+            "start": 23.35,
+            "end": 23.94
+          }
+        ]
+      },
+      {
+        "text": "and export it to Word.",
+        "start": 23.94,
+        "end": 25.225,
+        "words": [
+          {
+            "w": "and",
+            "start": 23.94,
+            "end": 24.07
+          },
+          {
+            "w": "export",
+            "start": 24.07,
+            "end": 24.58
+          },
+          {
+            "w": "it",
+            "start": 24.58,
+            "end": 24.65
+          },
+          {
+            "w": "to",
+            "start": 24.65,
+            "end": 24.75
+          },
+          {
+            "w": "Word.",
+            "start": 24.75,
+            "end": 25.225
+          }
+        ]
+      },
+      {
+        "text": "Hello Wokil gives you",
+        "start": 25.935,
+        "end": 27.11,
+        "words": [
+          {
+            "w": "Hello",
+            "start": 25.935,
+            "end": 26.25
+          },
+          {
+            "w": "Wokil",
+            "start": 26.25,
+            "end": 26.77
+          },
+          {
+            "w": "gives",
+            "start": 26.77,
+            "end": 27.01
+          },
+          {
+            "w": "you",
+            "start": 27.01,
+            "end": 27.11
+          }
+        ]
+      },
+      {
+        "text": "speed. The decision",
+        "start": 27.11,
+        "end": 28.78,
+        "words": [
+          {
+            "w": "speed.",
+            "start": 27.11,
+            "end": 27.665
+          },
+          {
+            "w": "The",
+            "start": 28.235,
+            "end": 28.29
+          },
+          {
+            "w": "decision",
+            "start": 28.29,
+            "end": 28.78
+          }
+        ]
+      },
+      {
+        "text": "stays yours.",
+        "start": 28.78,
+        "end": 29.715,
+        "words": [
+          {
+            "w": "stays",
+            "start": 28.78,
+            "end": 29.15
+          },
+          {
+            "w": "yours.",
+            "start": 29.15,
+            "end": 29.715
+          }
+        ]
+      },
+      {
+        "text": "Book your free demo at",
+        "start": 30.395,
+        "end": 31.74,
+        "words": [
+          {
+            "w": "Book",
+            "start": 30.395,
+            "end": 30.64
+          },
+          {
+            "w": "your",
+            "start": 30.64,
+            "end": 30.76
+          },
+          {
+            "w": "free",
+            "start": 30.76,
+            "end": 31.05
+          },
+          {
+            "w": "demo",
+            "start": 31.05,
+            "end": 31.47
+          },
+          {
+            "w": "at",
+            "start": 31.47,
+            "end": 31.74
+          }
+        ]
+      },
+      {
+        "text": "hellowokil dot com.",
+        "start": 31.74,
+        "end": 33.2,
+        "words": [
+          {
+            "w": "hellowokil",
+            "start": 31.74,
+            "end": 32.39
+          },
+          {
+            "w": "dot",
+            "start": 32.39,
+            "end": 32.68
+          },
+          {
+            "w": "com.",
+            "start": 32.68,
+            "end": 33.2
+          }
+        ]
+      }
+    ]
+  },
+  "alignment_method": "asr",
+  "warnings": []
+}

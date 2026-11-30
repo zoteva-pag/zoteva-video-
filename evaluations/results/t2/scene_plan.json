@@ -1,0 +1,519 @@
+{
+  "project": "t2",
+  "title": "Test 2 — 60-second feature demonstration (vertical 9:16 social)",
+  "product": "hello-wokil",
+  "language": "en",
+  "format": {
+    "fps": 30,
+    "visual_lead": 0.2
+  },
+  "audio": {
+    "voice": "voice.wav",
+    "voice_delay": 0.4,
+    "tail": 2.4
+  },
+  "captions": {
+    "enabled": true,
+    "max_chars_portrait": 26
+  },
+  "creative": {
+    "concept": "A guided tour through four real capabilities, each proven by the product's own UI.",
+    "audience": "Advocates scrolling social feeds, often with sound off (burned-in captions).",
+    "tone": "Practical, confident, specific.",
+    "visual_language": "One idea per screen; big type at the top third, UI in the centre, captions in the lower safe area.",
+    "motion_language": "UI interactions are the motion: typing, results cascading, ticks, counters.",
+    "color": "Alternate navy (search, data) and cream (drafting, trust) to chapter the story.",
+    "typography": "Serif display headlines, sans UI; captions in Noto Sans with active-word gold.",
+    "music": "Original procedural bed, 100 bpm, ducked.",
+    "story_arc": "Familiar pain -> search -> depth of the library -> drafting -> AI that does not guess -> hearings -> trust -> CTA."
+  },
+  "scenes": [
+    {
+      "id": "pain",
+      "type": "ArchiveShelf",
+      "sentences": [
+        0,
+        1
+      ],
+      "camera": "drift-up",
+      "anchors": {
+        "case": "A case comes in"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Every lawyer in Nepal",
+            "size": 92
+          },
+          {
+            "text": "knows the feeling.",
+            "size": 92,
+            "emphasis": [
+              "feeling."
+            ]
+          }
+        ],
+        "sync": "voice"
+      },
+      "sfx": [
+        {
+          "name": "swell",
+          "at": "anchor:case",
+          "offset": -1.0,
+          "gain_db": -20
+        }
+      ],
+      "storyboard": {
+        "visual": "Navy, shelves of NKP volumes by year rising from below.",
+        "animation": "Headline on the voice; spines cascade.",
+        "camera": "Slow vertical drift",
+        "assets": [
+          "2D shelf"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "search",
+      "type": "SearchDemo",
+      "sentences": [
+        2,
+        3,
+        4
+      ],
+      "transition": "slide-up",
+      "camera": [
+        {
+          "at": 0,
+          "scale": 1.0
+        },
+        {
+          "at": "anchor:results",
+          "scale": 1.0
+        },
+        {
+          "at": "anchor:highlight",
+          "scale": 1.08,
+          "y": 0.03
+        }
+      ],
+      "anchors": {
+        "type": "type",
+        "results": "Results come back",
+        "highlight": "highlighted",
+        "land": "Land encroachment",
+        "decision": "decision number",
+        "roman": "Romanized"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Just type what",
+            "size": 74
+          },
+          {
+            "text": "you are looking for.",
+            "size": 74,
+            "emphasis": [
+              "looking"
+            ]
+          }
+        ],
+        "typeAt": "type",
+        "resultsAt": "results",
+        "selectAt": "highlight",
+        "queryGlowAt": "land",
+        "examples": [
+          {
+            "text": "jagga khichola",
+            "at": "roman"
+          },
+          {
+            "text": "नि.नं. ११३९९",
+            "at": "decision"
+          },
+          {
+            "text": "सार्वजनिक जग्गा"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "name": "typing",
+          "at": "anchor:type",
+          "gain_db": -22
+        },
+        {
+          "name": "click",
+          "at": "anchor:results",
+          "offset": -0.3,
+          "gain_db": -18
+        },
+        {
+          "name": "whoosh_soft",
+          "at": "anchor:results",
+          "gain_db": -22
+        },
+        {
+          "name": "tick",
+          "at": "anchor:highlight",
+          "gain_db": -14
+        }
+      ],
+      "storyboard": {
+        "visual": "The real public precedent-search widget: query, examples (Romanized, decision no.), NKP results.",
+        "animation": "Query types on 'type'; search box glows on 'Land encroachment'; decision-no. and Romanized example chips light up as spoken; results grow in on 'Results come back'; matches highlight; first result saved.",
+        "camera": "Holds, then pushes into results on 'highlighted'",
+        "assets": [
+          "UI recreation: site precedent search (verbatim results)"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "library",
+      "type": "StatsCounter",
+      "sentences": [
+        5
+      ],
+      "transition": "wipe",
+      "camera": "push-in",
+      "anchors": {
+        "nkp": "ten thousand",
+        "bulletin": "eleven thousand",
+        "acts": "seven hundred"
+      },
+      "props": {
+        "kicker": "Behind the search",
+        "numerals": "deva",
+        "stats": [
+          {
+            "value": 10554,
+            "label": "ने.का.प. नजिर",
+            "at": "nkp"
+          },
+          {
+            "value": 10980,
+            "label": "सर्वोच्च अदालत बुलेटिनका फैसला",
+            "at": "bulletin"
+          },
+          {
+            "value": 740,
+            "label": "ऐन-नियम",
+            "at": "acts"
+          },
+          {
+            "value": 34058,
+            "label": "दफा",
+            "at": "acts"
+          }
+        ],
+        "range": {
+          "from": "वि.सं. २०१५",
+          "to": "२०८२"
+        },
+        "note": "स्रोत: hellowokil.com, नोभेम्बर २०२६"
+      },
+      "sfx": [
+        {
+          "name": "tick",
+          "at": "anchor:nkp",
+          "gain_db": -16
+        },
+        {
+          "name": "tick",
+          "at": "anchor:bulletin",
+          "gain_db": -16
+        },
+        {
+          "name": "tick",
+          "at": "anchor:acts",
+          "gain_db": -16
+        }
+      ],
+      "storyboard": {
+        "visual": "Four verified figures from the site counting up, with the BS year range bar.",
+        "animation": "Each figure counts up when the VO names it.",
+        "camera": "Push-in",
+        "assets": [
+          "Figures from hellowokil.com (29 Nov 2026)"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "plaint",
+      "type": "NitiProgress",
+      "sentences": [
+        6,
+        7
+      ],
+      "transition": "blur",
+      "camera": "static",
+      "anchors": {
+        "facts": "extracts the facts",
+        "precedents": "finds the precedents",
+        "law": "finds the law"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Need a plaint?",
+            "size": 84,
+            "emphasis": [
+              "plaint?"
+            ]
+          }
+        ],
+        "items": [
+          {
+            "text": "तथ्य निकालियो",
+            "at": "facts"
+          },
+          {
+            "text": "मिल्दो नजिर खोजियो",
+            "at": "precedents"
+          },
+          {
+            "text": "लागू हुने कानून खोजियो",
+            "at": "law"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "anchor:facts",
+          "gain_db": -20
+        },
+        {
+          "name": "pop",
+          "at": "anchor:precedents",
+          "gain_db": -20
+        },
+        {
+          "name": "pop",
+          "at": "anchor:law",
+          "gain_db": -20
+        }
+      ],
+      "storyboard": {
+        "visual": "Step tracker + Niti AI progress card.",
+        "animation": "Ticks land on each named step.",
+        "camera": "Locked",
+        "assets": [
+          "UI recreation: site demo step 2"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "noguess",
+      "type": "DraftReview",
+      "sentences": [
+        8,
+        9
+      ],
+      "transition": "paper",
+      "camera": [
+        {
+          "at": 0,
+          "scale": 1.0
+        },
+        {
+          "at": "anchor:empty",
+          "scale": 1.1,
+          "y": 0.02
+        }
+      ],
+      "anchors": {
+        "empty": "leaves the box empty",
+        "guess": "does not guess"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Niti AI",
+            "size": 86
+          },
+          {
+            "text": "does not guess.",
+            "size": 86,
+            "emphasis": [
+              "guess."
+            ],
+            "at": "guess"
+          }
+        ],
+        "emptyAt": "empty",
+        "approveAt": 99999,
+        "exportAt": 99999
+      },
+      "sfx": [
+        {
+          "name": "paper",
+          "at": "start",
+          "gain_db": -18
+        },
+        {
+          "name": "pop",
+          "at": "anchor:empty",
+          "gain_db": -18
+        }
+      ],
+      "storyboard": {
+        "visual": "The drafted plaint with the unknown claim amount left as a red empty bracket.",
+        "animation": "Empty field pulses on 'leaves the box empty'; headline lands on 'does not guess'.",
+        "camera": "Push toward the empty field",
+        "assets": [
+          "UI recreation: site demo step 3"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "hearings",
+      "type": "HearingDesk",
+      "sentences": [
+        10
+      ],
+      "transition": "slide-left",
+      "camera": "static",
+      "anchors": {
+        "cal": "Bikram Sambat"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Hearings, dates, deadlines.",
+            "size": 70
+          },
+          {
+            "text": "One BS calendar.",
+            "size": 70,
+            "emphasis": [
+              "BS"
+            ],
+            "at": "cal"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "name": "click",
+          "at": "+0.8",
+          "gain_db": -20
+        }
+      ],
+      "storyboard": {
+        "visual": "Hearing desk sample (fictional case numbers, labelled as on the site).",
+        "animation": "Week strip, then cases slide in with auto-status tags.",
+        "camera": "Locked",
+        "assets": [
+          "UI recreation: site 'मुद्दा' tab sample desk"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "trust",
+      "type": "TrustPillars",
+      "sentences": [
+        11,
+        12,
+        13
+      ],
+      "transition": "fade",
+      "camera": "static",
+      "anchors": {
+        "verified": "verified",
+        "private": "private",
+        "approve": "approve"
+      },
+      "props": {
+        "theme": "light",
+        "items": [
+          {
+            "icon": "shield",
+            "title": "प्रमाणित स्रोत मात्र",
+            "body": "नेपाल कानून पत्रिका र नेपाल राजपत्रबाट, citation सहित।",
+            "at": "verified"
+          },
+          {
+            "icon": "lock",
+            "title": "फर्मको डेटा गोप्य",
+            "body": "एउटा फर्मको मुद्दा अर्को फर्मले देख्दैन।",
+            "at": "private"
+          },
+          {
+            "icon": "approve",
+            "title": "तपाईंले approve नगरी केही तयार हुँदैन",
+            "body": "Niti AI ले लेखेको हरेक मस्यौदा “जाँच्न बाँकी” मा बस्छ।",
+            "at": "approve"
+          }
+        ]
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "anchor:verified",
+          "gain_db": -20
+        },
+        {
+          "name": "pop",
+          "at": "anchor:private",
+          "gain_db": -20
+        },
+        {
+          "name": "pop",
+          "at": "anchor:approve",
+          "gain_db": -20
+        }
+      ],
+      "storyboard": {
+        "visual": "The site's three trust principles, verbatim.",
+        "animation": "One card per sentence, icons draw on.",
+        "camera": "Locked",
+        "assets": [
+          "Site trust copy"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "cta",
+      "type": "EndCard",
+      "sentences": [
+        14,
+        15
+      ],
+      "transition": "iris",
+      "camera": "static",
+      "anchors": {
+        "demo": "free demo"
+      },
+      "props": {
+        "tagline": "नेपालको Legal AI",
+        "cta": "Free Demo बुक गर्नुहोस्",
+        "url": "hellowokil.com",
+        "ctaAt": "demo"
+      },
+      "sfx": [
+        {
+          "name": "confirm",
+          "at": "anchor:demo",
+          "gain_db": -20
+        }
+      ],
+      "storyboard": {
+        "visual": "End card.",
+        "animation": "Logo, CTA on 'free demo'.",
+        "camera": "Static",
+        "assets": [
+          "Logo"
+        ],
+        "tech": "Remotion"
+      }
+    }
+  ]
+}

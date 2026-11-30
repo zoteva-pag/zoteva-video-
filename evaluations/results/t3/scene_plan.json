@@ -1,0 +1,350 @@
+{
+  "project": "t3",
+  "title": "Test 3 — Cinematic product launch",
+  "product": "hello-wokil",
+  "language": "en",
+  "format": {
+    "fps": 30,
+    "visual_lead": 0.3
+  },
+  "audio": {
+    "voice": "voice.wav",
+    "voice_delay": 1.0,
+    "tail": 3.2
+  },
+  "captions": {
+    "enabled": false
+  },
+  "creative": {
+    "concept": "The archive becomes an answer. Weight -> light -> clarity.",
+    "audience": "Nepali legal profession; launch film for social and events.",
+    "tone": "Cinematic, restrained, assured. Slower cadence, more air.",
+    "visual_language": "3D for the two moments that need physical weight (the library, the scales); 2D brand system for product truth.",
+    "motion_language": "Slow dollies and orbits; long holds; masked type; iris reveal for the name.",
+    "color": "Warm library pools against navy; gold metal; cream reveal.",
+    "typography": "Large serif, few words per frame.",
+    "music": "Original procedural cinematic bed (D minor, slow swells), impact on the name.",
+    "story_arc": "Heritage (volumes) -> burden (hours) -> turn (answers) -> reveal (name) -> promise (search, draft, decide) -> sign-off."
+  },
+  "scenes": [
+    {
+      "id": "library",
+      "type": "BlenderClip",
+      "sentences": [
+        0
+      ],
+      "camera": "static",
+      "props": {
+        "dir": "media/library",
+        "frames": 180,
+        "overlay": {
+          "lines": [
+            {
+              "text": "Nepal's law has lived",
+              "size": 92
+            },
+            {
+              "text": "in volumes.",
+              "size": 92,
+              "emphasis": [
+                "volumes."
+              ]
+            }
+          ],
+          "position": "bottom",
+          "sync": "voice"
+        }
+      },
+      "sfx": [
+        {
+          "name": "riser",
+          "at": "+1.0",
+          "gain_db": -26
+        }
+      ],
+      "storyboard": {
+        "visual": "3D: a dim aisle of bound law volumes, gold bands catching warm pools of light.",
+        "animation": "Slow dolly down the aisle; English words reveal on the voice.",
+        "camera": "Dolly forward 3.2 m, shallow depth of field",
+        "assets": [
+          "blender/scenes/law_library.py"
+        ],
+        "tech": "Blender (EEVEE) -> PNG sequence -> Remotion"
+      }
+    },
+    {
+      "id": "weight",
+      "type": "Statement",
+      "sentences": [
+        1,
+        2
+      ],
+      "transition": "blur",
+      "camera": "push-in",
+      "anchors": {
+        "hours": "Countless hours"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Thousands of judgments.",
+            "size": 110
+          },
+          {
+            "text": "Countless hours.",
+            "size": 110,
+            "emphasis": [
+              "hours."
+            ]
+          }
+        ],
+        "sync": "voice",
+        "underline": false
+      },
+      "sfx": [
+        {
+          "name": "impact",
+          "at": "anchor:hours",
+          "gain_db": -24
+        }
+      ],
+      "storyboard": {
+        "visual": "Pure type on navy.",
+        "animation": "Two lines land word-by-word on the voice.",
+        "camera": "Slow push-in",
+        "assets": [],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "answers",
+      "type": "SearchDemo",
+      "sentences": [
+        3
+      ],
+      "transition": "zoom-through",
+      "camera": [
+        {
+          "at": 0,
+          "scale": 1.0
+        },
+        {
+          "at": "100%",
+          "scale": 1.08,
+          "x": 0.02
+        }
+      ],
+      "anchors": {
+        "answers": "answers"
+      },
+      "props": {
+        "lines": [
+          {
+            "text": "Now, that knowledge",
+            "size": 58
+          },
+          {
+            "text": "answers you.",
+            "size": 58,
+            "emphasis": [
+              "answers",
+              "you."
+            ]
+          }
+        ],
+        "typeAt": 4,
+        "resultsAt": "answers"
+      },
+      "sfx": [
+        {
+          "name": "typing",
+          "at": "+0.2",
+          "gain_db": -24
+        },
+        {
+          "name": "whoosh_soft",
+          "at": "anchor:answers",
+          "gain_db": -22
+        }
+      ],
+      "storyboard": {
+        "visual": "The public precedent-search widget: query types, real NKP results return with highlights.",
+        "animation": "Typing, results cascade on 'answers'.",
+        "camera": "Push in",
+        "assets": [
+          "UI recreation: site precedent search"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "reveal",
+      "type": "EndCard",
+      "sentences": [
+        4,
+        5
+      ],
+      "transition": "iris",
+      "camera": "pull-out",
+      "anchors": {
+        "name": "Hello Wokil"
+      },
+      "props": {
+        "tagline": "नेपालको Legal AI"
+      },
+      "sfx": [
+        {
+          "name": "swell",
+          "at": "start",
+          "offset": -1.2,
+          "gain_db": -18
+        },
+        {
+          "name": "impact",
+          "at": "start",
+          "gain_db": -16
+        }
+      ],
+      "storyboard": {
+        "visual": "Name reveal on cream: logo + the site's positioning line.",
+        "animation": "Iris opens from navy to cream; logo settles; tagline rises.",
+        "camera": "Slow pull-out",
+        "assets": [
+          "Logo"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "promise",
+      "type": "TrustPillars",
+      "sentences": [
+        6,
+        7
+      ],
+      "transition": "slide-up",
+      "camera": "static",
+      "anchors": {
+        "search": "Search",
+        "draft": "Draft"
+      },
+      "props": {
+        "theme": "dark",
+        "items": [
+          {
+            "icon": "search",
+            "title": "Search in minutes.",
+            "body": "ने.का.प. नजिर, बुलेटिन र ऐन-नियम",
+            "at": "search"
+          },
+          {
+            "icon": "doc",
+            "title": "Draft with sources.",
+            "body": "हरेक स्रोत देखाइन्छ",
+            "at": "draft"
+          }
+        ],
+        "scale": 1.45,
+        "kicker": "Hello Wokil"
+      },
+      "sfx": [
+        {
+          "name": "pop",
+          "at": "anchor:search",
+          "gain_db": -22
+        },
+        {
+          "name": "pop",
+          "at": "anchor:draft",
+          "gain_db": -22
+        }
+      ],
+      "storyboard": {
+        "visual": "Two promise cards on navy, Nepali sub-lines from the site.",
+        "animation": "Cards rise on each phrase; icons draw.",
+        "camera": "Locked",
+        "assets": [
+          "Line icons"
+        ],
+        "tech": "Remotion"
+      }
+    },
+    {
+      "id": "decide",
+      "type": "BlenderClip",
+      "sentences": [
+        8
+      ],
+      "transition": "fade",
+      "camera": "static",
+      "props": {
+        "dir": "media/scales",
+        "frames": 100,
+        "overlay": {
+          "lines": [
+            {
+              "text": "Decide for yourself.",
+              "size": 92,
+              "emphasis": [
+                "yourself."
+              ]
+            }
+          ],
+          "position": "bottom",
+          "sync": "voice"
+        }
+      },
+      "sfx": [
+        {
+          "name": "chime",
+          "at": "+1.6",
+          "gain_db": -24
+        }
+      ],
+      "storyboard": {
+        "visual": "3D gold scales of justice; the imbalanced beam settles level.",
+        "animation": "Damped settle lands as the line completes.",
+        "camera": "Slow orbit",
+        "assets": [
+          "blender/scenes/scales_of_justice.py"
+        ],
+        "tech": "Blender (EEVEE) -> PNG sequence -> Remotion"
+      }
+    },
+    {
+      "id": "signoff",
+      "type": "EndCard",
+      "sentences": [
+        9
+      ],
+      "transition": "wipe",
+      "camera": "push-in",
+      "anchors": {
+        "z": "Zoteva"
+      },
+      "props": {
+        "tagline": "नेपालको Legal AI",
+        "cta": "Free Demo बुक गर्नुहोस्",
+        "url": "hellowokil.com",
+        "ctaAt": 20,
+        "byline": "by Zoteva"
+      },
+      "sfx": [
+        {
+          "name": "confirm",
+          "at": "+0.7",
+          "gain_db": -22
+        }
+      ],
+      "storyboard": {
+        "visual": "Final card with CTA and maker.",
+        "animation": "Gold wipe; CTA and byline rise.",
+        "camera": "Very slow push",
+        "assets": [
+          "Logo"
+        ],
+        "tech": "Remotion"
+      }
+    }
+  ]
+}

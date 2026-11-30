@@ -1,0 +1,21 @@
+{
+  "name": "Hello Wokil",
+  "url": "hellowokil.com",
+  "logo": "logo.png",
+  "logoNeedsLightBg": true,
+  "numerals": "deva",
+  "colors": {
+    "navy": "#0E1A33", "navy2": "#13234A", "navyGlow": "#203566", "ink": "#121A2E",
+    "cream": "#F7F4ED", "paper": "#FFFFFF", "sand": "#EFEADF",
+    "gold": "#D9B779", "goldDeep": "#8A6A2C",
+    "crimson": "#B3263E", "crimsonTint": "#FDECEF",
+    "green": "#0F6E5A", "greenTint": "#E8F5F0",
+    "slate": "#4A5168", "muted": "#5F667B", "line": "#E4DFD3", "mist": "#C8D0E4", "steel": "#9AA6C4"
+  },
+  "fonts": {
+    "display": "'Noto Serif Devanagari', 'Noto Serif', Georgia, serif",
+    "body": "'Noto Sans Devanagari', 'Inter', system-ui, sans-serif",
+    "ui": "'Inter', 'Noto Sans Devanagari', system-ui, sans-serif"
+  },
+  "_source": "Computed styles of https://hellowokil.com captured 2026-11-29. Logo matted from the site's own PNG (assets/brand/hello-wokil-sm.png, 376x176). Replace with the master vector logo when available."
+}
